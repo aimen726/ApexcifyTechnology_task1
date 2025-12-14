@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Apexcify Technologys — Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- top header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">A</div>
+        <div class="brand-text">
+          <div class="company">Apexcify</div>
+          <div class="tag">Technologys</div>
+        </div>
+      </div>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+
+      <nav id="main-nav" class="nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- hero -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <h1 class="hero-title">We build beautiful digital products<br><span class="accent">fast & scaled for growth.</span></h1>
+        <p class="lead">Apexcify Technologys — web, mobile, cloud, AI & UX services for ambitious teams.</p>
+        <div class="hero-cta">
+          <a href="services.html" class="btn primary">Our Services</a>
+          <a href="portfolio.html" class="btn ghost">View Work</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="carousel" id="featuredCarousel" aria-roledescription="carousel">
+          <button class="carousel-ctrl prev" id="carouselPrev">◀</button>
+          <div class="carousel-track">
+            <div class="carousel-item" style="background-image:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=60')">
+              <div class="carousel-caption">Skyline Dashboard — Analytics</div>
+            </div>
+            <div class="carousel-item" style="background-image:url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=60')">
+              <div class="carousel-caption">Nebula App — Mobile Native</div>
+            </div>
+          </div>
+          <button class="carousel-ctrl next" id="carouselNext">▶</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- services preview -->
+  <section class="section services-preview">
+    <div class="container">
+      <h2 class="section-title">Core Services</h2>
+      <p class="muted">A broad toolkit for product teams — pick what you need.</p>
+
+      <div class="cards-grid">
+        <!-- service card (repeat) -->
+        <article class="card animated" data-anim="fade-up">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=60" alt="Web Development">
+          <h3>Web Development</h3>
+          <p>High-performance responsive web apps and PWAs.</p>
+        </article>
+
+        <article class="card animated" data-anim="fade-up">
+          <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=60" alt="Mobile Apps">
+          <h3>Mobile Apps</h3>
+          <p>Native & cross-platform mobile solutions.</p>
+        </article>
+
+        <article class="card animated" data-anim="fade-up">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=60" alt="Cloud">
+          <h3>Cloud & DevOps</h3>
+          <p>Serverless, infra automation and platform engineering.</p>
+        </article>
+
+        <article class="card animated" data-anim="fade-up">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=60" alt="UIUX">
+          <h3>UI / UX Design</h3>
+          <p>User research, design systems, prototyping.</p>
+        </article>
+
+        <article class="card animated" data-anim="fade-up">
+          <img src="https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&fit=crop&w=900&q=60" alt="Ecommerce">
+          <h3>E-commerce</h3>
+          <p>Product catalogs, checkout flows and payments.</p>
+        </article>
+      </div>
+
+      <div class="center"><a href="services.html" class="btn primary">See all services</a></div>
+    </div>
+  </section>
+
+  <!-- mini portfolio with filters -->
+  <section class="section portfolio-preview">
+    <div class="container">
+      <div class="flex-between">
+        <div>
+          <h2 class="section-title">Selected Projects</h2>
+          <p class="muted">Filter by category</p>
+        </div>
+
+        <div class="filters" role="toolbar" aria-label="Portfolio filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+          <button class="filter-btn" data-filter="cloud">Cloud</button>
+          <button class="filter-btn" data-filter="ecom">E-commerce</button>
+          <button class="filter-btn" data-filter="ai">AI</button>
+        </div>
+      </div>
+
+      <div id="portfolioGrid" class="portfolio-grid">
+        <!-- portfolio items (online images) -->
+        <figure class="portfolio-item" data-category="web" data-title="Apex Webstore" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=60" alt="Apex Webstore">
+          <figcaption>Apex Webstore</figcaption>
+        </figure>
+
+        <figure class="portfolio-item" data-category="mobile" data-title="Nebula App" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=60" alt="Nebula App">
+          <figcaption>Nebula App</figcaption>
+        </figure>
+
+        <figure class="portfolio-item" data-category="web" data-title="Realtime Chat" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1525182008055-f88b95ff7980?auto=format&fit=crop&w=900&q=60" alt="Realtime Chat">
+          <figcaption>Realtime Chat</figcaption>
+        </figure>
+
+        <figure class="portfolio-item" data-category="cloud" data-title="Serverless Sync" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=900&q=60" alt="Serverless Sync">
+          <figcaption>Serverless Sync</figcaption>
+        </figure>
+
+        <figure class="portfolio-item" data-category="ecom" data-title="Pocket Wallet" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=900&q=60" alt="Pocket Wallet">
+          <figcaption>Pocket Wallet</figcaption>
+        </figure>
+
+      <div class="center" style="margin-top:18px"><a href="portfolio.html" class="btn ghost">View full portfolio</a></div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-left">© <strong>Apexcify Technologys</strong> — Built with care</div>
+      <div class="footer-right"><a href="contact.html">Get in touch</a></div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+    <button class="lb-prev" id="lbPrev" aria-label="Previous">◀</button>
+    <div class="lb-media" id="lbMedia"><img src="" alt=""></div>
+    <button class="lb-next" id="lbNext" aria-label="Next">▶</button>
+    <div class="lb-caption" id="lbCaption"></div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

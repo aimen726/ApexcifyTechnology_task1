@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Apexcify — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">A</div>
+        <div class="brand-text">
+          <div class="company">Apexcify</div>
+          <div class="tag">Technologys</div>
+        </div>
+      </div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+      <nav id="main-nav" class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a class="active" href="portfolio.html">Portfolio</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Portfolio Section -->
+  <main class="section">
+    <div class="container">
+      <h1 class="section-title center">Full Portfolio</h1>
+      <p class="muted center">Filter and explore past projects.</p>
+
+      <!-- Filter Buttons -->
+      <div class="filters center" style="margin:18px 0;">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="cloud">Cloud</button>
+        <button class="filter-btn" data-filter="ecom">E-commerce</button>
+        <button class="filter-btn" data-filter="ai">AI</button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div id="portfolioGridFull" class="portfolio-grid">
+        <figure class="portfolio-item" data-category="web" data-title="Apex Webstore">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=60" alt="">
+          <figcaption>Apex Webstore</figcaption>
+        </figure>
+
+        <figure class="portfolio-item" data-category="mobile" data-title="Nebula App">
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=60" alt="">
+          <figcaption>Nebula App</figcaption>
+        </figure>
+
+        <figure class="portfolio-item" data-category="web" data-title="Realtime Chat">
+          <img src="https://images.unsplash.com/photo-1525182008055-f88b95ff7980?auto=format&fit=crop&w=900&q=60" alt="">
+          <figcaption>Realtime Chat</figcaption>
+        </figure>
+
+        <figure class="portfolio-item" data-category="cloud" data-title="CloudLift">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=60" alt="">
+          <figcaption>CloudLift</figcaption>
+        </figure>
+
+        <figure class="portfolio-item" data-category="ecom" data-title="Pocket Wallet">
+          <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=900&q=60" alt="">
+          <figcaption>Pocket Wallet</figcaption>
+        </figure>
+
+        
+
+        <figure class="portfolio-item" data-category="ecom" data-title="Apex CRM">
+          <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=900&q=60" alt="">
+          <figcaption>Apex CRM</figcaption>
+        </figure>
+
+        <figure class="portfolio-item" data-category="cloud" data-title="Serverless Sync">
+          <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=900&q=60" alt="">
+          <figcaption>Serverless Sync</figcaption>
+        </figure>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-left">© Apexcify Technologys</div>
+      <div class="footer-right"><a href="contact.html">Contact</a></div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose">✕</button>
+    <button class="lb-prev" id="lbPrev">◀</button>
+    <div class="lb-media" id="lbMedia"><img src=""></div>
+    <button class="lb-next" id="lbNext">▶</button>
+    <div class="lb-caption" id="lbCaption"></div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
